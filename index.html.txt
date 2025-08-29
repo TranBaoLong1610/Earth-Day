@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Earth Day</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      text-align: center;
+      background-image: url('https://uploads.onecompiler.io/42tw2xd75/43fjpju5d/IMG_9590.jpeg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      color: white;
+      height: 100vh;
+      margin: 0;
+      padding-top: 100px;
+      backdrop-filter: brightness(0.8);
+    }
+    input, button {
+      padding: 10px;
+      font-size: 16px;
+      margin-top: 10px;
+      border: none;
+      border-radius: 5px;
+    }
+    button {
+      background-color: #333;
+      color: white;
+      cursor: pointer;
+    }
+    #result {
+      margin-top: 20px;
+      font-weight: bold;
+      font-size: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Pick a Letter, Get a Nice Quote for Earth Day</h1>
+  <p>Enter a letter: A to Z</p>
+  <input type="text" id="userInput" maxlength="1">
+  <button onclick="checkJob()">Give Quote!</button>
+  <div id="result"></div>
+
+  <script>
+    function checkJob() {
+      const input = document.getElementById('userInput').value.toUpperCase();
+      let result = "";
+
+      if (input === "A") {
+        result = "A – Act now, the Earth can't wait.";
+      } else if (input === "B") {
+        result = "B – Breathe in nature, breathe out gratitude.";
+      } else if (input === "C") {
+        result = "C – Change begins with a single step toward sustainability.";
+      } else if (input === "D") {
+        result = "D – Don’t let our planet become a memory.";
+      } else if (input === "E") {
+        result = "E – Every tree is a promise to the future.";
+      } else if (input === "F") {
+        result = "F – Fight for forests, for they fight for you.";
+      } else if (input === "G") {
+        result = "G – Grow gardens, grow hope.";
+      } else if (input === "H") {
+        result = "H – Heal the Earth, and it will heal you.";
+      } else if (input === "I") {
+        result = "I – Invest in the planet—it pays in life.";
+      } else if (input === "J") {
+        result = "J – Join hands to protect what we all share.";
+      } else if (input === "K") {
+        result = "K – Keep oceans blue and skies clear.";
+      } else if (input === "L") {
+        result = "L – Love the Earth like your only home—because it is.";
+      } else if (input === "M") {
+        result = "M – Make every day Earth Day.";
+      } else if (input === "N") {
+        result = "N – Nature is not a place to visit. It is home.";
+      } else if (input === "O") {
+        result = "O – One Earth, one chance.";
+      } else if (input === "P") {
+        result = "P – Protect what you can’t replace.";
+      } else if (input === "Q") {
+        result = "Q – Quiet moments in nature speak the loudest.";
+      } else if (input === "R") {
+        result = "R – Reduce. Reuse. Reconnect.";
+      } else if (input === "S") {
+        result = "S – Small acts make a big difference.";
+      } else if (input === "T") {
+        result = "T – The Earth thrives when we care.";
+      } else if (input === "U") {
+        result = "U – Use wisely, waste less.";
+      } else if (input === "V") {
+        result = "V – Value the Earth—it's priceless.";
+      } else if (input === "W") {
+        result = "W – Walk gently on the Earth.";
+      } else if (input === "X") {
+        result = "X – eXplore nature to understand its worth.";
+      } else if (input === "Y") {
+        result = "Y – You are the change our planet needs.";
+      } else if (input === "Z") {
+        result = "Z – Zero waste is the way forward.";
+      } else {
+        result = "Please enter a valid letter from A to Z.";
+      }
+
+      document.getElementById('result').innerText = result;
+    }
+  </script>
+</body>
+</html>
